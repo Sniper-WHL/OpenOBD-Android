@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">OpenOBD</string>
+    <string name="connect_prompt">连接 OBD 读取器</string>
+    <string name="supply">OBD 接口电压　%1$s</string>
+    <string name="sample_total">%1$s%2$d 条读数 · 仅在本机保存</string>
+    <string name="live_count">连续刷新中 · 已选 %1$d 项，下一轮应用勾选变化</string>
+    <string name="supported_pids">车辆报告的 PID　%1$s</string>
+    <string name="reading_summary">%1$s车辆报告 %2$d 项，匹配 %3$d 项，本次读到 %4$d 项。</string>
+</resources>

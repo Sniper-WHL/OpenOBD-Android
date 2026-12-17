@@ -1,0 +1,17 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'dev.openobd.android'
+    compileSdk 36
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    defaultConfig {
+        applicationId 'dev.openobd.android'
+        minSdk 23
+        targetSdk 36
+        versionCode 2
+        versionName '0.2.0'
+    }
+}
