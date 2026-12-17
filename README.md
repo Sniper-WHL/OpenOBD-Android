@@ -1,5 +1,7 @@
 # OpenOBD Android
 
+[下载 v0.2.0 安卓安装包](https://github.com/Sniper-WHL/OpenOBD-Android/releases/download/v0.2.0/OpenOBD-Android-v0.2.0.apk) · [版本说明和 SHA-256 校验值](https://github.com/Sniper-WHL/OpenOBD-Android/releases/tag/v0.2.0)
+
 用安卓手机连接兼容 ELM327 的蓝牙读取器，查看车辆支持的标准 OBD-II 数据，选取感兴趣的参数连续采集，导出 CSV 或原始响应。界面为简体中文，无需注册。支持 Android 6.0 及以上。
 
 **v0.2.0 · 预览版**　已用模拟响应测试协议解析、查询顺序、停止刷新和记录导出。蓝牙连接与实车读取仍待验证。项目独立开发，未获得任何车厂或读取器厂商背书。
